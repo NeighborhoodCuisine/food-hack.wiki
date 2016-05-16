@@ -1,1 +1,7 @@
-Welcome to the food-hack wiki!
+Request
+
+```javascript
+{
+  'ingredients': ['apple', 'tomato', 'beef']
+}
+```
